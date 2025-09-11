@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ConvoWay</title>
+  <link rel="icon" type="image/png" href="Website Logo.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Hide scrollbars and prevent scrolling */
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      height: 100%;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2em;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .message {
+      font-size: 1.2em;
+      margin-top: 5px;
+      animation: flicker 1s infinite;
+    }
+
+    @keyframes flicker {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .spinner {
+      margin-top: 30px;
+      width: 80px;
+      height: 80px;
+      border: 8px solid #ddd;
+      border-top: 8px solid #bb4756;
+      border-radius: 50%;
+      animation: spin 2s linear infinite;
+    }
+
+    .gear {
+      margin-top: 20px;
+      width: 50px;
+      height: 50px;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/34/Gear_icon.svg');
+      background-size: contain;
+      background-repeat: no-repeat;
+      animation: spin 2s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Completing Progress</h1>
+  <div class="message" id="loadingMessage">Loading...</div>
+
+  <div class="spinner"></div>
+  <div class="gear"></div>
+
+  <script>
+    // After 10 seconds, show "Progress Complete"
+    setTimeout(() => {
+      const message = document.getElementById('loadingMessage');
+      message.textContent = 'Progress Complete';
+      message.style.animation = 'none'; // Stop flicker
+
+      // After 2 more seconds (total 12), redirect
+      setTimeout(() => {
+        window.location.href = "Match Found.html"; // ← Replace with your website URL
+      }, 2000);
+
+    }, 10000);
+  </script>
+
+</body>
+</html>

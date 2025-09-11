@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>ConvoWay - About</title>
+  <link rel="icon" type="image/png" href="Website Logo.png">
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: url('https://i.pinimg.com/originals/6e/9a/52/6e9a52b657240c7c9405038fcbf0b9c2.gif') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+/* Left description box */
+header {
+  flex: 1 1 40%;
+  background-color: rgba(240, 157, 157, 0.5);
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+  padding: 30px;
+  min-width: 300px;
+}
+
+header h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+header p {
+  font-size: 18px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  margin-bottom: 15px;
+}
+
+span {
+  color: #bb4756;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.footer {
+  text-align: center;
+  padding: 20px 0 0;
+  font-size: 14px;
+  color: #ddd;
+  margin-top: 20px;
+}
+
+/* Right side with 4 boxes */
+.content {
+  flex: 1 1 50%;
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  gap: 60px;
+  justify-content: center;
+  align-content: start;
+  min-width: 300px;
+}
+
+.content div {
+  background-color: #ff92a17a;
+  box-shadow: 10px 10px 15px rgba(0,0,0,0.5);
+  width: 200px;
+  height: 250px;
+  border-radius: 5%;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.content div:hover {
+  background-color: #c57b85;
+}
+
+.content img {
+  width: 100px;
+  height: auto;
+  margin-top: 30px;
+}
+
+.content h2 {
+  margin-top: 20px;
+  color: #fff;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  font-weight: lighter;
+}
+
+.content a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 900px) {
+  body {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  header, .content {
+    flex: 1 1 100%;
+    max-width: 90%;
+  }
+
+  .content {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Left side description -->
+  <header>
+    <h1>What is <span>ConvoWay</span>?</h1>
+    <p>At ConvoWay, we believe that every conversation has the power to spark connection. In a world that often feels busy
+       and distant, we provide a space where you can slow down, meet someone new, and share genuine dialogue.</p>
+    <p>Whether you're here to exchange ideas, discover different perspectives, or simply enjoy the comfort of talking with
+       someone, ConvoWay offers a safe and welcoming environment where conversations can truly flow.</p>
+    <p>Take the first step—your next meaningful connection could be just a conversation away.</p>
+    <div class="footer">
+      &copy; 2025 ConvoWay. All rights reserved.
+    </div>
+  </header>
+
+  <!-- Right side 4 boxes -->
+  <div class="content">
+    <div class="home">
+      <a href="ConvoWay.html">
+        <img src="Home Icon.png" alt="Home">
+        <h2>Home</h2>
+      </a>
+    </div>
+    <div class="match">
+      <a href="Match.html">
+        <img src="Match Icon.png" alt="Match">
+        <h2>Find Match</h2>
+      </a>
+    </div>
+    <div class="message">
+      <a href="Description.html">
+        <img src="Description Icon.png" alt="Messages">
+        <h2>Describe Here</h2>
+      </a>
+    </div>
+    <div class="contact">
+      <a href="Contact Us.html">
+        <img src="Contact Icon.png" alt="Contact">
+        <h2>Contact Us</h2>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>

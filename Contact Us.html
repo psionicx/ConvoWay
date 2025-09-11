@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>ConvoWay - Contact Us</title>
+  <link rel="icon" type="image/png" href="Website Logo.png">
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: url('https://i.pinimg.com/originals/6e/9a/52/6e9a52b657240c7c9405038fcbf0b9c2.gif') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  padding: 20px;
+}
+
+/* Contact Form */
+header {
+  background-color: rgba(240, 157, 157, 0.5);
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+  max-width: 50%;
+  width: 50%;
+  height: 560px;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 20px 0 0 0;
+}
+
+header h2 {
+  color: #bb4756;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #fff;
+}
+
+input, textarea {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  resize: vertical;
+}
+
+button {
+  background-color: #ff92a0;
+  color: rgb(44, 6, 6);
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #c57b85;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #ddd;
+  margin-top: 20px;
+}
+
+/* Navigation Boxes */
+.content img {
+  width: 100px;
+  height: auto;
+  margin: 30% 0 0 23%;
+}
+
+.content h2 {
+  margin: 20% 0 0 0;
+  color: #ffffff;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  font-weight: lighter;
+}
+
+.content a {
+  text-align: center;
+  text-decoration: none;
+}
+
+.home, .about, .match, .message {
+  background-color: #ff92a17a;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+  width: 200px;
+  height: 250px;
+  border-radius: 5%;
+}
+
+.home { margin: -42% 0 0 55%; }
+.about { margin: -18.7% 0 0 74.8%; }
+.match { margin: 4% 0 0 55%; }
+.message { margin: -18.7% 0 0 74.8%; }
+
+/* Hover effect */
+.content :hover {
+  background-color: #c57b85;
+  transition: background-color, img, h2 0.3s ease;
+}
+
+/* ------------------- Responsive ------------------- */
+@media (max-width: 1024px) {
+  header {
+    max-width: 70%;
+    width: 70%;
+    margin: 20px auto;
+  }
+
+  .home, .about, .match, .message {
+    margin: 20px auto;
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    max-width: 90%;
+    width: 90%;
+  }
+
+  .home, .about, .match, .message {
+    width: 80%;
+    height: 220px;
+  }
+
+  .content img {
+    margin: 20% auto 10%;
+  }
+
+  .content h2 {
+    margin: 10px 0 0 0;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    max-width: 100%;
+    width: 100%;
+    padding: 15px;
+  }
+
+  .home, .about, .match, .message {
+    width: 100%;
+    height: 180px;
+  }
+
+  .content img {
+    width: 80px;
+    margin: 15% auto 10%;
+  }
+
+  .content h2 {
+    font-size: 16px;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- Contact Form Section -->
+  <header>
+    <h2>Send Us a Message</h2>
+    <form action="#" method="post">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+
+      <button type="submit">Send Message</button>
+      <div class="footer">
+        &copy; 2025 ConvoWay. All rights reserved.
+      </div>
+    </form>
+  </header>
+
+  <!-- Navigation Boxes -->
+  <div class="content">
+    <div class="home">
+      <a href="ConvoWay.html">
+        <img src="Home Icon.png" alt="Home Icon">
+        <h2>Home</h2>
+      </a>
+    </div>
+    <div class="about">
+      <a href="About.html">
+        <img src="About Icon.png" alt="About Icon">
+        <h2>About</h2>
+      </a>
+    </div>
+    <div class="match">
+      <a href="Match.html">
+        <img src="Match Icon.png" alt="Match Icon">
+        <h2>Match</h2>
+      </a>
+    </div>
+    <div class="message">
+      <a href="Description.html">
+        <img src="Description Icon.png" alt="Messages Icon">
+        <h2>Describe Here</h2>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
